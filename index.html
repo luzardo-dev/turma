@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progresso & Aprendizado — Prof. Luzardo</title>
+    <!-- Favicon Tecnológico (SVG base64) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2358a6ff'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 720px;
+            width: 100%;
+        }
+        header {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 20px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .brand-icon {
+            width: 28px;
+            height: 28px;
+            fill: #58a6ff;
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #58a6ff;
+        }
+        p.subtitle {
+            color: #8b949e;
+            font-size: 0.95rem;
+        }
+        
+        /* Seção dos Botões de Turmas */
+        .turmas-section {
+            margin-bottom: 35px;
+        }
+        .turmas-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #8b949e;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .turmas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+        .btn-turma {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: #21262d;
+            color: #c9d1d9;
+            border: 1px solid #30363d;
+            padding: 10px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .btn-turma:hover {
+            background-color: #30363d;
+            border-color: #58a6ff;
+            color: #58a6ff;
+            transform: translateY(-2px);
+        }
+
+        .cards-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 22px 26px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: #58a6ff;
+        }
+        .card-number {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #8b949e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .card-text {
+            font-size: 1rem;
+            color: #e6edf3;
+        }
+        .highlight {
+            color: #58a6ff;
+            font-weight: 600;
+        }
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #21262d;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+        footer a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="brand">
+                <svg class="brand-icon" viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <h1>Progresso & Aprendizado</h1>
+            </div>
+            <p class="subtitle">Reflexões essenciais para a jornada de desenvolvimento profissional.</p>
+        </header>
+
+        <!-- Botões de Links para Listas de Alunos por Turma -->
+        <section class="turmas-section">
+            <h2 class="turmas-title">Turma</h2>
+            <div class="turmas-grid">
+                <a href="turma-a.html" class="btn-turma">
+                    <span>👥</span> Informática para Internet - SESI
+                </a>
+                <a href="turma-b.html" class="btn-turma">
+                    <span>👥</span> Desenvolvimento - Manhã
+                </a>
+                <a href="turma-c.html" class="btn-turma">
+                    <span>👥</span> Desenvolvimento - Tarde
+                </a>
+                <a href="turma-d.html" class="btn-turma">
+                    <span>👥</span> Informática para Internet
+                </a>
+            </div>
+        </section>
+
+        <main class="cards-list">
+            <article class="card">
+                <div class="card-number">Pilares #01 — Colaboração</div>
+                <p class="card-text">
+                    Para evoluir como pessoa e profissional, é essencial entender o trabalho em grupo. 
+                    Haverá momentos em que a equipe vai te carregar e momentos em que <span class="highlight">você será o pilar do time</span>.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-number">Pilares #02 — Ação e Solução</div>
+                <p class="card-text">
+                    Um padre anunciou na missa: <em>"Tenho uma ótima notícia! Nossa igreja será toda climatizada e já temos todo o dinheiro necessário."</em> 
+                    Todos aplaudiram de pé.<br> Ele então completou: <span class="highlight">"A solução esta no bolso de vocês."</span>
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-number">Pilares #03 — Consistência & Propósito</div>
+                <p class="card-text">
+                    Toda mudança parece difícil no começo, mas quando o estudo vira rotina — ultrapassando os 21 dias seguidos —, tudo fica mais natural. 
+                    O que gera valor hoje não é apenas saber programar, mas sim a <span class="highlight">habilidade de solucionar problemas reais</span> do dia a dia.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-number">Pilares #04 — Equilíbrio & Limites</div>
+                <p class="card-text">
+                    Nunca tente carregar o mundo sozinho. Na área de desenvolvimento, é vital respeitar seus limites, cultivar hábitos saudáveis e <span class="highlight">separar o tempo de trabalho da vida pessoal</span>.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-number">Pilares #05 — Usabilidade & Responsabilidade</div>
+                <p class="card-text">
+                    O desenvolvimento de soluções cria dependências. Como desenvolvedores, devemos pautar nosso trabalho nos <span class="highlight">princípios da usabilidade</span> e ter em mente que também somos responsáveis pela capacitação e treinamento das ferramentas que criamos.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-number">Pilares #06 — Autonomia & Decisão</div>
+                <p class="card-text">
+                    O livre-arbítrio é temporário: <span class="highlight">se você não escolher seu caminho, alguém escolherá por você</span>.
+                </p>
+            </article>
+        </main>
+
+        <footer>
+            <p>Conteúdo por <strong>Prof. Luzardo</strong></p>
+            <p>Desenvolvido por <a href="https://luzardo.dev.br" target="_blank">luzardo.dev.br</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
