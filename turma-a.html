@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turma A — Progresso & Aprendizado</title>
+    <!-- Favicon Tecnológico (SVG base64) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2358a6ff'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+        header {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 20px;
+        }
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #58a6ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+        .btn-back:hover {
+            text-decoration: underline;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .brand-icon {
+            width: 28px;
+            height: 28px;
+            fill: #58a6ff;
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #58a6ff;
+        }
+        p.subtitle {
+            color: #8b949e;
+            font-size: 0.95rem;
+        }
+        .alunos-section {
+            margin-top: 10px;
+        }
+        .alunos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 16px;
+        }
+        .alumno-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 16px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .alumno-card:hover {
+            transform: translateY(-2px);
+            border-color: #58a6ff;
+        }
+        .alumno-name {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #e6edf3;
+            margin-bottom: 12px;
+            text-transform: capitalize;
+        }
+        .btn-aluno {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: #21262d;
+            color: #58a6ff;
+            border: 1px solid #30363d;
+            padding: 8px 12px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .btn-aluno:hover {
+            background-color: #58a6ff;
+            color: #0d1117;
+        }
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #21262d;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+        footer a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <a href="index.html" class="btn-back">← Voltar para o Início</a>
+            <div class="brand">
+                <svg class="brand-icon" viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <h1>Alunos — Turma A</h1>
+            </div>
+            <p class="subtitle">Lista de projetos e subdomínios dos alunos da Turma A (Alligators).</p>
+        </header>
+
+        <main class="alunos-section">
+            <div class="alunos-grid">
+                <div class="alumno-card">
+                    <span class="alumno-name">Amanda</span>
+                    <a href="https://amanda.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Breno</span>
+                    <a href="https://breno.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Caio</span>
+                    <a href="https://caio.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Clara</span>
+                    <a href="https://clara.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Enzo</span>
+                    <a href="https://enzo.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Felipe</span>
+                    <a href="https://felipe.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Gabriel</span>
+                    <a href="https://gabriel.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Gabriel Henrique</span>
+                    <a href="https://gabrielhenrique.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Guilherme</span>
+                    <a href="https://guilherme.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Gustavo</span>
+                    <a href="https://gustavo.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Gustavo Erick</span>
+                    <a href="https://gustavoerick.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Gustavo Erik</span>
+                    <a href="https://gustavoerik.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Heitor</span>
+                    <a href="https://heitor.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Ítalo</span>
+                    <a href="https://italo.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Jef</span>
+                    <a href="https://jef.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Kaio</span>
+                    <a href="https://kaio.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Lívia</span>
+                    <a href="https://livia.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Ludmila</span>
+                    <a href="https://ludmila.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Marcelo</span>
+                    <a href="https://marcelo.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Mateus</span>
+                    <a href="https://mateus.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Nara</span>
+                    <a href="https://nara.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Pedro</span>
+                    <a href="https://pedro.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Raonny</span>
+                    <a href="https://raonny.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Rayssa</span>
+                    <a href="https://rayssa.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Sádila</span>
+                    <a href="https://sadila.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+                <div class="alumno-card">
+                    <span class="alumno-name">Valkymar</span>
+                    <a href="https://valkymar.alligators.com.br" target="_blank" class="btn-aluno">Acessar Site ↗</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Conteúdo por <strong>Prof. Luzardo</strong></p>
+            <p>Desenvolvido por <a href="https://luzardo.dev.br" target="_blank">luzardo.dev.br</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
